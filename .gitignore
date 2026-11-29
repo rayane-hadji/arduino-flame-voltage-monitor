@@ -1,0 +1,26 @@
+# Local and generated files
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+.settings/
+**/Debug/
+**/Release/
+**/build/
+**/install/
+**/log/
+**/__pycache__/
+*.db
+*.bak
+*.log
+*.pdb
+*.obj
+*.o
+*.elf
+*.bin
+*.hex
+*.ilk
+*.idb
+*.tmp
+*.pyc
+*.pyo
